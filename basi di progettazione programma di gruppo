@@ -35,4 +35,9 @@ magazzino: guadagno, spesa, numero pezzi.
 6)
 
 quali sono le classi ? 
-classe pezzo generico. Classe Soldi.  
+classe pezzo generico. Classe Soldi. Classe clienti.
+
+
+
+pezzo (codice, nome, marca, modello, prezzo);
+magazzino: pezzi_disponibili, spesa per i pezzi, guadagno su ogni pezzo (quanti soldi ottengo dopo la sottrazione con la spesa); 
